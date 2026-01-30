@@ -1,0 +1,3 @@
+# UV
+
+Command: `uv sync`
